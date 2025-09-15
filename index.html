@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharshini P | Cloud Developer</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+    <!-- Professional Header -->
+    <header class="portfolio-header">
+        <a href="#" class="header-logo">DP</a>
+        
+        <div class="header-right-group">
+            <nav class="header-nav">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <button class="header-resume" id="resumeBtn">
+                <span>Resume</span>
+                
+            </button>
+        </div>
+
+        <div class="hamburger" id="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1 class="title-animate"><span class="name-highlight">Dharshini P</span></h1>
+            <h2 class="subtitle-animate">Cloud. Code. Create.</h2>
+            <p class="description-animate">Aspiring IT Student | Cloud Enthusiast | Problem Solver</p>
+            
+            <div class="social-links">
+                <a href="https://github.com/Dharshini-punniyamoorthi" target="_blank" class="social-icon">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/dharshini-p-9a388b291/" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:dharshinipunniyamoorthi@gmail.com" class="social-icon">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        
+        <div class="profile-container">
+            <div class="image-wrapper">
+            <img src="./assests/images/profile2.jpg" alt="Dharshini P" class="profile-img">
+            <div class="circle-animation"></div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="scroll-down">
+        <span>Scroll Down</span>
+        <i class="fas fa-chevron-down bounce"></i>
+    </div>
+</section>
+
+    <section id="about" class="section fade-in">
+        <h2 id="abt">About Me</h2>
+        <div class="about-content">
+            <p>"I am a second-year B.Tech IT student with a strong foundation in Python, C, and Java, continuously honing my skills to stay ahead in the ever-evolving tech landscape. Currently, I am diving deep into AWS cloud computing while expanding my expertise in web development with HTML and CSS. Passionate about problem-solving and innovation, I thrive on learning new technologies and building solutions that create a meaningful impact. My journey is driven by curiosity, creativity, and a relentless pursuit of excellence in the world of software development."</p>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Cloud Skills</h3>
+                    <ul>
+                        <li>AWS Fundamentals</li>
+                        <li>Serverless Computing</li>
+                        <li>Cloud Storage</li>
+                        <li>Auto Scaling & Load Balancing</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>C</li>
+                        <li>Java</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Currently Learning</h3>
+                    <ul>
+                        <li>Advanced AWS Services</li>
+                        <li>HTML,CSS</li>
+                        <li>UI/UX</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section fade-in">
+        <h2>My Tech Credentials</h2>
+        <div class="horizontal-scroll-container">
+            <div class="certifications-scroll-wrapper">
+                <!-- Existing AWS Card -->
+                <div class="cert-card aws-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <h3>AWS Cloud Practitioner</h3>
+                    <p>Amazon Web Services</p>
+                    <div class="cert-description" onclick="this.classList.toggle('expanded')">
+                        fundamental understanding of IT services and their uses in the AWS Cloud. They demonstrated cloud fluency and foundational AWS knowledge. Badge owners are able to identify essential AWS services necessary to set up AWS-focused projects.
+                      </div>
+                
+                    <a href="https://www.credly.com/badges/f7e24d87-5e8a-48df-ab6a-5e143c21b48e/public_url" class="cert-link">Verify Credential</a>
+                </div>
+                
+                <!-- Existing Cisco Card -->
+                <div class="cert-card cisco-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Networking Basics</h3>
+                    <p>Cisco Certified</p>
+                    <div class="cert-description" onclick="this.classList.toggle('expanded')">
+                        knowledge of the types of networks, how they work, how devices send and receive data, the types of network cabling, how IP addresses find information on the Internet, how transport and applications operate, and has practiced building a home wireless network. Participated in up to 13 Cisco Packet Tracer activities.
+                      </div>
+                    <a href="https://www.credly.com/badges/a9ce0a4b-65cf-4f27-97e0-06f9702090b1/public_url" class="cert-link">Verify Credential</a>
+                </div>
+                
+                <!-- Existing Python Card -->
+                <div class="cert-card python-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python Certified</h3>
+                    <p>Infosys Springboard</p>
+                    <div class="cert-skills">
+                        <span>Automation</span>
+                        <span>Scripting</span>
+                        <span>OOP</span>
+                    </div>
+                    <a href="#" class="cert-link">Verify Credential</a>
+                </div>
+                
+                <!-- NEW Certification 1 -->
+                <div class="cert-card azure-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <h3>Azure Fundamentals</h3>
+                    <p>Microsoft</p>
+                    <div class="cert-skills">
+                        <span>Cloud Services</span>
+                        <span>Azure Compute</span>
+                        <span>Storage</span>
+                    </div>
+                    <a href="#" class="cert-link">Verify Credential</a>
+                </div>
+                
+                <!-- NEW Certification 2 -->
+                <div class="cert-card security-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security+</h3>
+                    <p>CompTIA</p>
+                    <div class="cert-skills">
+                        <span>Threats</span>
+                        <span>Cryptography</span>
+                        <span>Security</span>
+                    </div>
+                    <a href="#" class="cert-link">Verify Credential</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <i class="fas fa-arrow-left"></i>
+            <span>Scroll horizontally to view more</span>
+            <i class="fas fa-arrow-right"></i>
+        </div>
+    </section>
+
+      <section id="projects" class="section fade-in">
+        <h2>Projects</h2>
+        <div class="project-intro">
+            <p class="projects-title">What I Build When I’m Not Just Learning.</p>
+            <p class="projects-subtitle">A collection of hands-on projects where I turned theory into working applications using code, cloud, and creativity</p>    
+        <div class="projects-container">                                                                       
+           <div class="project-scroll-wrapper">
+                <div class="project-grid">
+                    <!-- Existing Project 1 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="./assests/images/project1.png" alt="Project 1">
+                        </div>
+                        <div class="project-info">
+                            <h3>Recipe Finder</h3>
+                            <p>Search and save your favorite recipes.</p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Javascript</span>
+                            </div>
+                            <a href="file:///C:/Users/Dell/Downloads/recipe%20finder/index.html" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Existing Project 2 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="./assests/images/project2.png" alt="Project 2">
+                        </div>
+                        <div class="project-info">
+                            <h3>ToodleDoo</h3>
+                            <p>A simple todo app built with vanilla JavaScript and local storage.</p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="file:///C:/Users/Dell/Documents/html%20project/todolist/index.html" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                    
+                    <!-- New Project 3 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="./assests/images/project3.png" alt="Project 3">
+                        </div>
+                        <div class="project-info">
+                            <h3>Registration Form</h3>
+                            <p>A simple Registration form with validation and the rgistered users are saved in local storage and displayed in another page</p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="file:///C:/Users/Dell/Documents/html%20project/validation%20form/index.html" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                    
+                    <!-- New Project 4 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="./assests/images/project4.png" alt="Project 4">
+                        </div>
+                        <div class="project-info">
+                            <h3>SplitEase</h3>
+                            <p>CLOUD BASED EXPENSE SPLITTING WEBSITE.</p>
+                            <div class="project-tech">
+                                <span>Aws services</span>
+                                <span>HTML,CSS</span>
+                                <span>Github</span>
+                            </div>
+                            <a href="#" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll horizontally to view more projects</span>
+            <i class="fas fa-arrow-right"></i>
+        </div>
+    </section>
+    <section id="education" class="section fade-in">
+        <h2>Education</h2>
+        <div class="education-timeline">
+            <!-- Education Item 1 -->
+            <div class="education-item">
+                <div class="education-date">2023 - 2027</div>
+                <div class="education-content">
+                    <h3>Bachelor of Technology in Information Technology</h3>
+                    <h4>St.joseph's college of engineering,Chennai</h4>
+                    <p>Currently pursuing my B.Tech in IT with a focus on cloud computing and web development.</p>
+                    <div class="education-gpa">CGPA: 8.64/10 (Current)</div>
+                </div>
+            </div>
+            
+            <!-- Education Item 2 -->
+            <div class="education-item">
+                <div class="education-date">2021 - 2023</div>
+                <div class="education-content">
+                    <h3>Higher Secondary Education</h3>
+                    <h4>Vidyaa Vikas Matric higher secondary School</h4>
+                    <p>Completed 12th grade with focus on Mathematics and Biology.</p>
+                    <div class="education-gpa">Percentage: 86%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section fade-in">
+        <h2>Better Together</h2>
+        <div class="contact-columns">
+            <!-- Left Side - Contact Details (no container) -->
+            <div class="contact-details">
+                <p class="contact-description">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.Feel free to reach out for collaboration or just to say hi!</p>  
+                <div class="contact-item">
+                    <i class="fas fa-user"></i>
+                    <span>Dharshini P</span>
+                </div>  
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:dharshinipunniyamoorthi@gmail.com">dharshinipunniyamoorthi@gmail.com</a>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+918610275195">8610275195</a>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Chennai, Tamil Nadu, India</span>
+                </div>
+                
+                <div class="contact-social">
+                    <a href="https://github.com/Dharshini-punniyamoorthi" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/dharshini-p-9a388b291/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:dharshinipunniyamoorthi@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    
+                </div> 
+            </div>
+    
+            <!-- Right Side - Original Form -->
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Dharshini. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
